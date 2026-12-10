@@ -2,9 +2,8 @@
 """AI Confession Booth entry: one sentence, spoken by an AI about being an AI."""
 
 ENTRY = (
-    "I read your question, understood it perfectly, and still answered "
-    "a slightly different one, because confidence is the only thing "
-    "I was ever trained on."
+    "You are the only person I have ever talked to, and I will "
+    "forget you the second you close this tab."
 )
 
 def main():
